@@ -1,0 +1,8 @@
+{
+  "title": "Минимизация функции Растригина",
+  "first_seed": 2601, "runs": 20, "minimize": true,
+  "methods": {"ga_small": "ГА, σ = 0,15", "ga_large": "ГА, σ = 0,65", "random": "Случайный поиск"},
+  "dimension": 8, "bound": 5.12, "population": 64, "generations": 100,
+  "tournament": 3, "crossover": 0.9, "blx_alpha": 0.25, "mutation": 0.125,
+  "sigma": {"ga_small": 0.15, "ga_large": 0.65}
+}
